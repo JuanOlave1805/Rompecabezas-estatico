@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "imagenMaxPx": 1600,
+  "dificultades": [
+    {"id":"muy-facil","nombre":"Muy fácil","piezas":9,"fondoGuia":true,"vistaPrevia":true,"rotacion":false,"toleranciaEncaje":0.3},
+    {"id":"facil","nombre":"Fácil","piezas":25,"fondoGuia":true,"vistaPrevia":true,"rotacion":false,"toleranciaEncaje":0.2},
+    {"id":"medio","nombre":"Medio","piezas":49,"fondoGuia":false,"vistaPrevia":true,"rotacion":false,"toleranciaEncaje":0.15},
+    {"id":"dificil","nombre":"Difícil","piezas":100,"fondoGuia":false,"vistaPrevia":true,"rotacion":true,"toleranciaEncaje":0.12},
+    {"id":"experto","nombre":"Experto","piezas":196,"fondoGuia":false,"vistaPrevia":false,"rotacion":true,"toleranciaEncaje":0.1}
+  ],
+  "formas": [
+    {"id":"cuadrada","nombre":"Cuadrada"},
+    {"id":"clasica","nombre":"Clásica"},
+    {"id":"triangular","nombre":"Triangular"},
+    {"id":"hexagonal","nombre":"Hexagonal"},
+    {"id":"irregular","nombre":"Irregular"}
+  ]
+}

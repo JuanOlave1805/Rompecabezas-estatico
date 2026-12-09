@@ -1,0 +1,22 @@
+:root{color-scheme:light dark;--fondo:#e8eef2;--tinta:#17263a;--panel:#fff;--accion:#c2255c}
+@media (prefers-color-scheme:dark){:root{--fondo:#17212f;--tinta:#eaf1f7;--panel:#233247;--accion:#e64980}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:16px/1.5 "Trebuchet MS",system-ui,sans-serif}
+main{max-width:30rem;margin:auto;padding:1rem;display:grid;gap:.8rem}
+h1{font-size:2.4rem;margin:.5rem 0}
+h2{font-size:1.2rem;margin:1rem 0 0}
+#zona{display:grid;place-items:center;min-height:12rem;padding:1rem;text-align:center;background:var(--panel);border:3px dashed var(--accion);border-radius:1rem;cursor:pointer}
+#zona input{position:absolute;opacity:0;width:1px;height:1px}
+#zona:focus-within{outline:3px solid var(--tinta)}
+#muestra{max-width:100%;max-height:16rem}
+select,button{font:inherit;padding:.6rem .9rem;border-radius:.5rem;border:1px solid var(--tinta);background:var(--panel);color:var(--tinta)}
+select{width:100%}
+#jugar{background:var(--accion);border-color:var(--accion);color:#fff}
+button:disabled{opacity:.5}
+#juego{height:100vh;height:100dvh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.5rem;text-align:center}
+#mesa{flex:1;min-height:0;position:relative;padding:.25rem}
+#lienzo,#previa{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#lienzo{touch-action:none}
+#previa{background:var(--fondo)}
